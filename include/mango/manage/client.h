@@ -50,7 +50,7 @@ enum { UP, DOWN, LEFT, RIGHT, UNDIR, ALLDIR }; /* smartmovewin */
 	 !(A)->isunglobal)
 #define ISFAKETILED(A)                                                         \
 	(A && !(A)->isfloating && !(A)->isminimized && !(A)->iskilling &&          \
-	 !(A)->isunglobal)
+	 !(A)->isunglobal && !(A)->ismaximizescreen)
 #define VISIBLEON(C, M)                                                        \
 	((C) && (M) && (C)->mon == (M) && !(C)->isminimized &&                     \
 	 (((C)->tags & (M)->tagset[(M)->seltags] || (C)->isglobal ||               \
