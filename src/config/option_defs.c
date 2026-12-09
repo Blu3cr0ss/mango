@@ -368,6 +368,8 @@ bool parse_option(Config *config, char *key, char *value, int line_number) {
 		config->allow_lock_transparent = atoi(value);
 	} else if (strcmp(key, "auto_reload_config") == 0) {
 		config->auto_reload_config = atoi(value);
+	} else if (strcmp(key, "persistent_fullscreen") == 0) {
+		config->persistent_fullscreen = atoi(value);
 	} else if (strcmp(key, "no_border_when_single") == 0) {
 		config->no_border_when_single = atoi(value);
 	} else if (strcmp(key, "no_radius_when_single") == 0) {

@@ -865,7 +865,7 @@ void scroller_insert_stack(Client *c, Client *target_client,
 
 	if (c->isfullscreen)
 		client_set_fullscreen(c, 0, true);
-	if (c->ismaximizescreen)
+	if (c->ismaximizescreen && config.persistent_fullscreen == 0)
 		client_set_maximize_screen(c, 0, true);
 
 	Monitor *m = c->mon;

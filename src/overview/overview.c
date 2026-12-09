@@ -403,7 +403,7 @@ void overview_restore(Client *c, const Arg *arg) {
 		// top
 		resize(c, c->overview_backup_geom, (ResizeOpts){.interact = 0});
 	} else if (c->isfullscreen || c->ismaximizescreen) {
-		if (want_restore_fullscreen(c) && c->ismaximizescreen) {
+		if ((want_restore_fullscreen(c) || config.persistent_fullscreen == 1) && c->ismaximizescreen) {
 			client_set_maximize_screen(c, 1, false);
 		} else if (want_restore_fullscreen(c) && c->isfullscreen) {
 			client_set_fullscreen(c, 1, false);

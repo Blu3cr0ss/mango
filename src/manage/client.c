@@ -3838,6 +3838,8 @@ void clear_fullscreen_for_incoming_tiled_client(Client *incoming) {
 
 /* Clears the fullscreen flag and restores the border zeroed at fullscreen. */
 void clear_fullscreen_flag(Client *c) {
+	if (config.persistent_fullscreen)
+		return;
 	uint32_t id = c->mon->pertag->ltidxs[get_client_tag_idx(c)]->id;
 
 	if (!c->isfloating && (id == SCROLLER || id == VERTICAL_SCROLLER ||

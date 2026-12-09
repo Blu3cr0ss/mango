@@ -408,6 +408,7 @@ typedef struct {
 	int32_t special_tag_cross_monitor;
 	int32_t focus_cross_tag;
 	int32_t view_current_to_back;
+	int32_t persistent_fullscreen;
 	int32_t no_border_when_single;
 	int32_t no_radius_when_single;
 	int32_t monocle_no_border;
